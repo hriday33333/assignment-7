@@ -93,7 +93,7 @@ function factorial(n) {
   }
   return result;
 }
-console.log(factorial(5)); 
+console.log(factorial(5));
 
 // Problem 10: PingPong Challenge
 function pingPong() {
@@ -110,4 +110,4 @@ function pingPong() {
   }
 }
 pingPong();
-// Output: 1, 2, Ping, 4, Pong, Ping, 7, 8, Ping, Pong, 11, Ping, 13, 14, PingPong, 16, 17, Ping, 19, Pong
+
